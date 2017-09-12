@@ -39,7 +39,7 @@ This is pretty much all we need to understand to build our robot.
 
 ---
 
-## 3. Building Otto
+## 3. List of items required to build Otto
 Below is the list of items we need to build Otto.
 
 | Item | What do we need it for     |
@@ -60,3 +60,15 @@ We need to put all the above items inside the body of the robot. How do we creat
 * Upper legs (x2)
 * Left lower leg
 * Right lower leg
+
+You can find six `.stl` files under the folder `3D print` in this repo. You can use them to take a 3D printout.
+
+---
+
+## 4. Connecting everything together
+
+The image below shows how the four servo motors needs to be connected to Arduino Nano:
+
+![](https://github.com/skyrockprojects/otto-matic/blob/master/images/Otto_Motor_Connections.jpg)
+
+Here, each "connection" consists of three wires connected to three pins: G (ground), V (voltage) and S (signal). By convention, wire of darkest color is G and red colored wire is V. Each of the slots 2,3,4 and 5 has three pins - G, V and S respectively. Make sure the darkest wire is connected to G, red wire to V and yellow wire to S respectively.
