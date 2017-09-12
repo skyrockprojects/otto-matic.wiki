@@ -112,3 +112,28 @@ servo[0].write(80)
 ```
 
 Refer to the documentation for more details.
+
+### 5.2 Creating first dance steps
+Using the above two functions, let's create our first program. We will rotate the motor by a certain angle and then pause the program so as to allow the motor to complete the rotation. You can pause the entire program by `t` milliseconds typing `delay(t)`.
+
+In order to know what does zero degree correspond to, we turn the lower two motors by angles of 0 and 180 degrees respectively. We then reset the angle to mid-position (90 degrees):
+
+```c++
+//setup() function
+servo[0].write(0);
+servo[1].write(180);
+delay(5000);
+servo[0].write(90);
+servo[1].write(90);
+```
+
+To create a continuous dance motion, we will write the below code inside the `loop()` function:
+
+```c++
+for(int i=0;i<2;i++) servo[i].write(i*30+30);
+delay(1000);
+for(int i=0;i<2;i++) servo[i].write(90);
+delay(1000);
+```
+
+Run the code and see your robot dance to your own code. Congratulations! You just created your first dancing robot. 
