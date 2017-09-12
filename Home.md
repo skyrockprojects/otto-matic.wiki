@@ -83,7 +83,7 @@ For now we will only connect the servo motors to Arduino. You can connect HC-SR0
 
 Now that we have setup the connections, we can start programming to communicate with the motors. We need to be able to instruct motors with rotate with our program. Arduino provides a standard library `Servo.h` that contains the functions we need to do so. Let's have a look at the library: https://www.arduino.cc/en/Reference/Servo
 
-First of all, we need to tell our program which pins are connected to the motors. Remember that we connected pins 2,3,4 and 5 to the motors. We can do so using the `(attach())[https://www.arduino.cc/en/Reference/ServoAttach]` function like so:
+First of all, we need to tell our program which pins are connected to the motors. Remember that we connected pins 2,3,4 and 5 to the motors. We can do so using the [attach()](https://www.arduino.cc/en/Reference/ServoAttach) function like so:
 
 ```c++
 #define PIN_RR 5
@@ -103,3 +103,12 @@ void setup(){
   ...
 }
 ```
+
+### 5.1 Rotating motors programmatically
+Now that our program knows which pins to use to communicate with the motors, we can rotate the motors by using the [write()](https://www.arduino.cc/en/Reference/ServoWrite) function like so:
+
+```c++
+servo[0].write(80)
+```
+
+Refer to the documentation for more details.
