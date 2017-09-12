@@ -65,7 +65,7 @@ You can find six `.stl` files under the folder `3D print` in this repo. You can 
 
 ---
 
-## 4. Connecting everything together
+## 4. Connecting servo motors with Arduino Nano
 
 The image below shows how the four servo motors needs to be connected to Arduino Nano:
 
@@ -73,4 +73,33 @@ The image below shows how the four servo motors needs to be connected to Arduino
 
 Source: https://www.hackster.io/cparrapa/otto-build-your-own-robot-in-one-hour-5f2a1c
 
-Here, each "connection" consists of three wires connected to three pins: G (ground), V (voltage) and S (signal). By convention, wire of darkest color is G and red colored wire is V. Each of the slots 2,3,4 and 5 has three pins - G, V and S respectively. Make sure the darkest wire is connected to G, red wire to V and yellow wire to S respectively.
+Here, each "connection to servo motor" consists of three wires connected to three pins: G (ground), V (voltage) and S (signal). By convention, wire of darkest color is G and red colored wire is V. Each of the slots 2,3,4 and 5 has three pins - G, V and S respectively. Make sure the darkest wire is connected to G, red wire to V and yellow wire to S respectively.
+
+For now we will only connect the servo motors to Arduino. You can connect HC-SR04 and 5V Buzzer to Arduino Nano yourself as an exercise. The pins to connect to are shown in the same image above.
+
+---
+
+## 5. Talking to motors with Arduino code
+
+Now that we have setup the connections, we can start programming to communicate with the motors. We need to be able to instruct motors with rotate with our program. Arduino provides a standard library `Servo.h` that contains the functions we need to do so. Let's have a look at the library: https://www.arduino.cc/en/Reference/Servo
+
+First of all, we need to tell our program which pins are connected to the motors. Remember that we connected pins 2,3,4 and 5 to the motors. We can do so using the `(attach())[https://www.arduino.cc/en/Reference/ServoAttach]` function like so:
+
+```c++
+#define PIN_RR 5
+#define PIN_RL 4
+#define PIN_YR 3
+#define PIN_YL 2
+
+void setup(){
+  ...
+  ...
+
+  servo[0].attach(PIN_RR);
+  servo[1].attach(PIN_RL);
+  servo[2].attach(PIN_YR);
+  servo[3].attach(PIN_YL);
+  ...
+  ...
+}
+```
