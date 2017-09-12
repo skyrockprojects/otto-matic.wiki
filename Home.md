@@ -136,4 +136,8 @@ for(int i=0;i<2;i++) servo[i].write(90);
 delay(1000);
 ```
 
-Run the code and see your robot dance to your own code. Congratulations! You just created your first dancing robot. 
+You can see the entire code [here](https://github.com/skyrockprojects/otto-matic/blob/master/basic_functions/basic_functions.ino).
+
+The file [smooth_criminal](https://github.com/skyrockprojects/otto-matic/blob/master/OTTO_smooth_criminal/OTTO_smooth_criminal.ino) contains more dance moves. Feel free to go through that code and modify or write your own steps.
+
+Run the code and see your robot dance to your own code. Congratulations! You just created your first dancing robot.
