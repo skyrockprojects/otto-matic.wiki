@@ -1,11 +1,11 @@
 ## 1. Introduction
 In this project, we will build a robot that can dance. Here's how it looks like:
 
-![]()
+![](https://github.com/skyrockprojects/otto-matic/blob/master/images/Otto_Skyrock.jpg)
 
 Here's a glimpse of the dance moves it can do:
 
-![]()
+![](https://github.com/skyrockprojects/otto-matic/blob/master/images/otto_demo.gif)
 
 ---
 
