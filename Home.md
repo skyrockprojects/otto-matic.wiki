@@ -7,6 +7,8 @@ Here's a glimpse of the dance moves it can do:
 
 ![]()
 
+---
+
 ## 2. Understanding how it works
 Before we start talking about what we need and how we need to assemble the components, let's take a moment to notice how does it work. Specifically, notice
 
@@ -26,6 +28,35 @@ Let's notice how each leg of the robot moves. Any object in space can move in th
 **You can calculate the precise location of a leg if you know the angles of rotation around the two axes.** The minimum number of parameters required to find out the precise location of a system is known as degrees of freedom of that system. In our case, each robot leg has two degrees of freedom.
 
 ### 2.2 Moving robot legs
-If you want to rotate an object around an axis, what can you use to do so? **A motor**. We will be using a servo motor for each rotation. Note that a motor rotates around one axis only. Since each leg of our robot can rotate around two different axes, we need two motors for each leg. Hence, for two legs, we need four motors in total. 
+If you want to rotate an object around an axis, what can you use to do so? **A motor**. We will be using a servo motor for each rotation. Note that a motor rotates around one axis only. Since each leg of our robot can rotate around two different axes, we need two motors for each leg. Hence, for two legs, we need four motors in total.
 
-#### Programming dance moves
+### 2.3 Programming dance moves
+Now that we have the motors in place, we need to control those motors programmatically. Note that the motors are attached to legs and control the movement of legs. By controlling how the motors run with a piece of code, we can control how a robot moves its legs. Hence, we need to write a program to make the robot dance.
+
+**How do we allow a piece of code to control a servo motor? By using Arduino Nano.** Arduino Nano acts as an interface between hardware and software.
+
+This is pretty much all we need to understand to build our robot.
+
+---
+
+## 3. Building Otto
+Below is the list of items we need to build Otto.
+
+| Item | What do we need it for     |
+| :------------- | :------------- |
+| Arduino Nano       | Will enable program to interact with servo motors       |
+| Arduino Nano Shield       | A Shield simply provides more pins connected to Arduino Nano. We need more pins because the number of pins on Arduino Nano might not be enough to connect with four Servo motors and other sensors.       |
+| HC-SR04 Ultrasound sensor   | We can use this sensor to detect anything in front of the robot. We can then move the robot away from the obstacle or make it kick the obstacle or do anything else we want with it.  |
+| Mini servo SG90 9g (x4)  | Will be attached to legs of the robot  |
+| 5V Buzzer  | In case we want Otto to sing |
+| Female to Female breadboard connectors cable | To make connections between pins and motos |
+| 4 AA Battery case | To hold the batteries  |
+| 1.5V AA batteries (x4) | To power Otto |
+
+We need to put all the above items inside the body of the robot. How do we create the body of the robot? We will 3D-print these body parts. The complete list of body parts to be printed out is:
+
+* Head
+* Torso
+* Upper legs (x2)
+* Left lower leg
+* Right lower leg
