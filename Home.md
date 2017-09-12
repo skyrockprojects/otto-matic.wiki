@@ -71,4 +71,6 @@ The image below shows how the four servo motors needs to be connected to Arduino
 
 ![](https://github.com/skyrockprojects/otto-matic/blob/master/images/Otto_Motor_Connections.jpg)
 
+Source: https://www.hackster.io/cparrapa/otto-build-your-own-robot-in-one-hour-5f2a1c
+
 Here, each "connection" consists of three wires connected to three pins: G (ground), V (voltage) and S (signal). By convention, wire of darkest color is G and red colored wire is V. Each of the slots 2,3,4 and 5 has three pins - G, V and S respectively. Make sure the darkest wire is connected to G, red wire to V and yellow wire to S respectively.
