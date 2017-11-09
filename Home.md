@@ -141,6 +141,13 @@ delay(1000);
 
 You can see the entire code [here](https://github.com/skyrockprojects/otto-matic/blob/master/basic_functions/basic_functions.ino).
 
+
+## 6. smooth_criminal & Import libraries    
 The file [smooth_criminal](https://github.com/skyrockprojects/otto-matic/blob/master/OTTO_smooth_criminal/OTTO_smooth_criminal.ino) contains more dance moves. Feel free to go through that code and modify or write your own steps.
+
+But when using smooth_criminal you'll need more libraries otherwise smooth_criminal can't compile.
+So you need to move folders from OTTO to Arduino libraries' folder.
+![](https://github.com/skyrockprojects/otto-matic/blob/master/images/OTTO%20library.PNG)    
+![](https://github.com/skyrockprojects/otto-matic/blob/master/images/Arduino%20library.PNG)    
 
 Run the code and see your robot dance to your own code. Congratulations! You just created your first dancing robot.
