@@ -53,6 +53,8 @@ Below is the list of items we need to build Otto.
 | 4 AA Battery case (x1) | To hold the batteries in the future |
 | Mini to USB cable (x1) | To give OTTO power  |    
 
+Soldering Arduino Nano like this:    
+![](https://github.com/skyrockprojects/otto-matic/blob/master/images/ArduinoNano-Soldering.jpg)    
 
 We need to put all the above items inside the body of the robot. How do we create the body of the robot? We will 3D-print these body parts. The complete list of body parts to be printed out is:
 
