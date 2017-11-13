@@ -50,7 +50,8 @@ Below is the list of items we need to build Otto.
 | Mini servo SG90 9g (x4)  | Will be attached to legs of the robot  |
 | 5V Buzzer  | In case we want Otto to sing |
 | Female to Female breadboard connectors cable (x6) | To make connections between pins and motors |
-| 4 AA Battery case | To hold the batteries  |
+| 4 AA Battery case | To hold the batteries in the future |
+| Mini to USB cable | To give OTTO power  |    
 
 
 We need to put all the above items inside the body of the robot. How do we create the body of the robot? We will 3D-print these body parts. The complete list of body parts to be printed out is:
