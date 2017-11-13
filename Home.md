@@ -151,4 +151,6 @@ So you need to move folders from OTTO to Arduino libraries' folder.
 ![](https://github.com/skyrockprojects/otto-matic/blob/master/images/OTTO%20library.PNG)    
 ![](https://github.com/skyrockprojects/otto-matic/blob/master/images/Arduino%20library.PNG)    
 
+After importing libraries, you need to reboot Arduino.    
+
 Run the code and see your robot dance to your own code. Congratulations! You just created your first dancing robot.
