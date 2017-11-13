@@ -44,14 +44,14 @@ Below is the list of items we need to build Otto.
 
 | Item | What do we need it for     |
 | :------------- | :------------- |
-| Arduino Nano       | Will enable program to interact with servo motors       |
-| Arduino Nano Shield       | A Shield simply provides more pins connected to Arduino Nano. We need more pins because the number of pins on Arduino Nano might not be enough to connect with four Servo motors and other sensors.       |
-| HC-SR04 Ultrasound sensor   | We can use this sensor to detect anything in front of the robot. We can then move the robot away from the obstacle or make it kick the obstacle or do anything else we want with it.  |
+| Arduino Nano (x1)     | Will enable program to interact with servo motors       |
+| Arduino Nano Shield (x1)      | A Shield simply provides more pins connected to Arduino Nano. We need more pins because the number of pins on Arduino Nano might not be enough to connect with four Servo motors and other sensors.       |
+| HC-SR04 Ultrasound sensor (x1)   | We can use this sensor to detect anything in front of the robot. We can then move the robot away from the obstacle or make it kick the obstacle or do anything else we want with it.  |
 | Mini servo SG90 9g (x4)  | Will be attached to legs of the robot  |
-| 5V Buzzer  | In case we want Otto to sing |
+| 5V Buzzer (x1)  | In case we want Otto to sing |
 | Female to Female breadboard connectors cable (x6) | To make connections between pins and motors |
-| 4 AA Battery case | To hold the batteries in the future |
-| Mini to USB cable | To give OTTO power  |    
+| 4 AA Battery case (x1) | To hold the batteries in the future |
+| Mini to USB cable (x1) | To give OTTO power  |    
 
 
 We need to put all the above items inside the body of the robot. How do we create the body of the robot? We will 3D-print these body parts. The complete list of body parts to be printed out is:
