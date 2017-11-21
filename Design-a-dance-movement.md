@@ -11,7 +11,7 @@ RR 5==>   -----   ------  <== RL 4
          |-----   ------|
 */
 ```
-# [https://www.arduino.cc/en/Reference/Servo](Reference Servo library )
+# [Reference Servo library](https://www.arduino.cc/en/Reference/Servo)
 
 ## 1. What's basic functions of servo motors we use?
 ```processing
