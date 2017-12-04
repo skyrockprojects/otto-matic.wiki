@@ -76,6 +76,8 @@ The image below shows how the four servo motors needs to be connected to Arduino
 
 Source: https://www.hackster.io/cparrapa/otto-build-your-own-robot-in-one-hour-5f2a1c
 
+Read full steps from source.
+
 Here, each "connection to servo motor" consists of three wires connected to three pins: G (ground), V (voltage) and S (signal). By convention, wire of darkest color is G and red colored wire is V. Each of the slots 2,3,4 and 5 has three pins - G, V and S respectively. Make sure the darkest wire is connected to G, red wire to V and yellow wire to S respectively.
 
 For now we will only connect the servo motors to Arduino. You can connect HC-SR04 and 5V Buzzer to Arduino Nano yourself as an exercise. The pins to connect to are shown in the same image above.
